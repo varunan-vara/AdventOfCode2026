@@ -1,7 +1,7 @@
 # Advent of Code 2026
 
 Solutions in C++17, using [AoCUtils](https://github.com/varunan-vara/AdventofCodeTemplate), pinned
-to `v1.0.0` in `CMakeLists.txt`. Needs `cmake` (3.19+) and a C++17 compiler. The first configure
+to `v1.1.0` in `CMakeLists.txt`. Needs `cmake` (3.19+) and a C++17 compiler. The first configure
 fetches the library, so it needs network access.
 
 ```
