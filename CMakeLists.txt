@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.19)
 project(AoC2026 LANGUAGES CXX)
 
+# Lets editors see the AOC_* definitions each challenge is compiled with
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 include(FetchContent)
 FetchContent_Declare(AoCUtils
     GIT_REPOSITORY https://github.com/varunan-vara/AdventofCodeTemplate.git
