@@ -4,7 +4,7 @@ project(AoC2026 LANGUAGES CXX)
 include(FetchContent)
 FetchContent_Declare(AoCUtils
     GIT_REPOSITORY https://github.com/varunan-vara/AdventofCodeTemplate.git
-    GIT_TAG v1.1.0
+    GIT_TAG v1.1.1
 )
 FetchContent_MakeAvailable(AoCUtils)
 
