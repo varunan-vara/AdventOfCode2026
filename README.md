@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-Solutions in C++17, using [AdventOfCodeTemplate](https://github.com/varunan-vara/AdventofCodeTemplate) and CMake.
+Solutions to [Advent of Code 2026](https://adventofcode.com/2026) in C++17, using [AdventOfCodeTemplate](https://github.com/varunan-vara/AdventofCodeTemplate) and CMake.
 
 ```
 cmake -B build                           # configure
