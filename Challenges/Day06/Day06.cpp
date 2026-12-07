@@ -80,7 +80,7 @@ class Solution : public AoCUtils::Solution {
         }
 
         std::string part2() override {
-            return "Not done"
+            return "Not done";
         }
 };
 
